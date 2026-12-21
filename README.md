@@ -1,5 +1,11 @@
 # dsh-harness-autostart
 
+> **Fork notice:** This repository is a fork of
+> [lolitakawayi/dsh-harness-autostart](https://github.com/lolitakawayi/dsh-harness-autostart),
+> licensed under the MIT License (Copyright © 2026 lolitakawayi; see [LICENSE](LICENSE)).
+> This fork keeps the upstream attribution and license, widens the DSH peer ranges to support
+> DSH `0.3.0` (version `1.0.1`), and points install links/bugs to this fork.
+
 A DeepSeek Harness plugin that makes the desktop app start with Windows, and gives you two ways to
 control that startup entry: a switch in **Settings → General**, and a `dsh_autostart` tool the model
 can call.
@@ -29,10 +35,10 @@ Removing the plugin removes the startup entry. Nothing is left behind.
 
 ## Install
 
-From npm, through the plugin manager in DSH:
+From this fork's GitHub repository, through the plugin manager in DSH:
 
 ```
-plugin_manager action=install_bundle target=dsh-harness-autostart
+plugin_manager action=install_bundle target=https://github.com/MarchAlva/dsh-harness-autostart.git
 ```
 
 Or from a local checkout:
@@ -98,4 +104,4 @@ as-is.
 
 ## License
 
-MIT
+MIT. Original work Copyright © 2026 lolitakawayi; see [LICENSE](LICENSE).

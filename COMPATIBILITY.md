@@ -1,5 +1,8 @@
 # Compatibility
 
+This is a fork of [lolitakawayi/dsh-harness-autostart](https://github.com/lolitakawayi/dsh-harness-autostart)
+under the upstream MIT License. See `README.md` for attribution.
+
 ## 1.0.1
 
 Widened the three DSH peer ranges to include the `0.3.0` line:

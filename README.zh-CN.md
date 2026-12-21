@@ -1,5 +1,11 @@
 # dsh-harness-autostart
 
+> **Fork 说明：** 本仓库基于
+> [lolitakawayi/dsh-harness-autostart](https://github.com/lolitakawayi/dsh-harness-autostart)
+> 修改，遵循原项目的 MIT 许可（Copyright © 2026 lolitakawayi，见 [LICENSE](LICENSE)）。
+> 本 fork 保留原作者署名与许可声明，扩大了 DSH peer 范围以支持 `0.3.0`（版本 `1.0.1`），
+> 并把安装来源与问题反馈地址指向本 fork。
+
 让 **DeepSeek Harness** 随 Windows 开机自动启动的 DSH 插件。控制入口有两个：**设置 → 通用**里的一个开关，以及模型可以调用的 `dsh_autostart` 工具。
 
 仅支持 Windows。其它平台上开关显示为禁用，工具返回 `unsupported-platform`。
@@ -22,10 +28,10 @@ HKCU\Software\Microsoft\Windows\CurrentVersion\Run
 
 ## 安装
 
-通过 DSH 里的插件管理器安装：
+通过 DSH 里的插件管理器安装本 fork 的 GitHub 仓库：
 
 ```
-plugin_manager action=install_bundle target=dsh-harness-autostart
+plugin_manager action=install_bundle target=https://github.com/MarchAlva/dsh-harness-autostart.git
 ```
 
 本地目录也可以用同一个动作，`target` 换成目录绝对路径。
@@ -83,4 +89,4 @@ reg delete "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" /v DeepSeekHarne
 
 ## 许可
 
-MIT
+MIT。原作者 Copyright © 2026 lolitakawayi，见 [LICENSE](LICENSE)。
