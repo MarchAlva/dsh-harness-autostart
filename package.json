@@ -1,6 +1,6 @@
 {
   "name": "dsh-harness-autostart",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Starts DeepSeek Harness automatically with Windows, and adds a Settings > General switch plus a dsh_autostart tool to inspect, enable or disable the startup entry.",
   "icon": "icon.svg",
   "type": "module",
@@ -19,13 +19,13 @@
     "windows",
     "run-key"
   ],
-  "homepage": "https://github.com/lolitakawayi/dsh-harness-autostart#readme",
+  "homepage": "https://github.com/MarchAlva/dsh-harness-autostart#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/lolitakawayi/dsh-harness-autostart.git"
+    "url": "git+https://github.com/MarchAlva/dsh-harness-autostart.git"
   },
   "bugs": {
-    "url": "https://github.com/lolitakawayi/dsh-harness-autostart/issues"
+    "url": "https://github.com/MarchAlva/dsh-harness-autostart/issues"
   },
   "exports": {
     ".": "./index.js",
@@ -41,7 +41,8 @@
     "icon.svg",
     "assets/icon-180.png",
     "README.md",
-    "README.zh-CN.md"
+    "README.zh-CN.md",
+    "COMPATIBILITY.md"
   ],
   "dsh": {
     "bundle": {
@@ -61,9 +62,9 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.4",
-    "@deepseek-ai/dsh-client-locale": ">=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0",
-    "@deepseek-ai/dsh-client-ui-settings-general": ">=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0",
-    "@deepseek-ai/dsh-host-webserver": ">=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0",
+    "@deepseek-ai/dsh-client-locale": ">=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-client-ui-settings-general": ">=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-host-webserver": ">=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0",
     "react": "^18.2.0"
   }
 }

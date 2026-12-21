@@ -1,0 +1,16 @@
+# Compatibility
+
+## 1.0.1
+
+Widened the three DSH peer ranges to include the `0.3.0` line:
+
+```
+>=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0
+```
+
+This fixes the “incompatible with dsh 0.3.0-rc.1/…/0.3.0-rc.4” warning from app-boot's
+`evaluatePluginCompatibility`. The plugin's host/client API usage is unchanged and was verified
+against DSH 0.3.0-rc.4: the host half imports and applies cleanly, registers `dsh_autostart`,
+serves the settings route, and the enable/disable lifecycle works.
+
+Older 0.2.x ranges are kept so the plugin remains installable on earlier DSH releases.
