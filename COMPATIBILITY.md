@@ -3,6 +3,18 @@
 This is a fork of [lolitakawayi/dsh-harness-autostart](https://github.com/lolitakawayi/dsh-harness-autostart)
 under the upstream MIT License. See `README.md` for attribution.
 
+## 1.0.2
+
+Widened the three DSH peer ranges again to include the `0.4.0` line:
+
+```
+>=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0
+```
+
+This fixes the incompatibility warning on DSH `0.4.0-rc.1`. The plugin's host/client API usage
+is unchanged; the host half imports, applies, registers `dsh_autostart`, and serves the settings
+route on `0.4.0-rc.1`.
+
 ## 1.0.1
 
 Widened the three DSH peer ranges to include the `0.3.0` line:
